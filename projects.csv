@@ -1,0 +1,66 @@
+category,project,repo,url,stars,last_push,latest_release,release_date,license,archived
+evaluation,langfuse,langfuse/langfuse,https://github.com/langfuse/langfuse,39210,2026-12-30,v4.107.0,2026-12-29,MIT core + enterprise (ee),false
+evaluation,promptfoo,promptfoo/promptfoo,https://github.com/promptfoo/promptfoo,29028,2026-12-30,0.128.0,2026-12-13,MIT,false
+evaluation,opik,comet-ml/opik,https://github.com/comet-ml/opik,23744,2026-12-30,2.5.22,2026-12-29,Apache-2.0,false
+evaluation,deepeval,confident-ai/deepeval,https://github.com/confident-ai/deepeval,20549,2026-12-29,python-v4.2.4,2026-09-22,Apache-2.0,false
+evaluation,ragas,vibrantlabsai/ragas,https://github.com/vibrantlabsai/ragas,16728,2026-11-14,v0.4.4,2026-11-14,Apache-2.0,false
+evaluation,phoenix,Arize-ai/phoenix,https://github.com/Arize-ai/phoenix,12879,2026-12-30,arize-phoenix-evals-v5.2.0,2026-12-29,Elastic-2.0,false
+evaluation,trulens,truera/trulens,https://github.com/truera/trulens,3738,2026-12-27,trulens-2.17.2,2026-12-14,MIT,false
+framework,langchain,langchain-ai/langchain,https://github.com/langchain-ai/langchain,151348,2026-12-30,langchain-core==1.9.8,2026-12-29,MIT,false
+framework,llama_index,run-llama/llama_index,https://github.com/run-llama/llama_index,53415,2026-12-30,v0.14.26,2026-11-13,MIT,false
+framework,langgraph,langchain-ai/langgraph,https://github.com/langchain-ai/langgraph,46999,2026-12-30,checkpointpostgres==3.3.1,2026-12-29,MIT,false
+framework,dspy,stanfordnlp/dspy,https://github.com/stanfordnlp/dspy,39740,2026-12-28,3.5.1,2026-12-18,MIT,false
+framework,haystack,deepset-ai/haystack,https://github.com/deepset-ai/haystack,27348,2026-12-29,v3.6.0,2026-12-10,Apache-2.0,false
+framework,txtai,neuml/txtai,https://github.com/neuml/txtai,13922,2026-12-27,v9.16.0,2026-12-22,Apache-2.0,false
+framework,chonkie,feyninc/chonkie,https://github.com/feyninc/chonkie,4873,2026-12-29,v1.7.0,2026-07-07,MIT,false
+framework,RAGatouille,AnswerDotAI/RAGatouille,https://github.com/AnswerDotAI/RAGatouille,3984,2025-05-17,0.0.9,2025-02-11,Apache-2.0,false
+learning,awesome-llm-apps,Shubhamsaboo/awesome-llm-apps,https://github.com/Shubhamsaboo/awesome-llm-apps,149976,2026-12-30,,,Apache-2.0,false
+learning,RAG_Techniques,NirDiamant/RAG_Techniques,https://github.com/NirDiamant/RAG_Techniques,30931,2026-11-02,,,see repo,false
+models,FlagEmbedding,FlagOpen/FlagEmbedding,https://github.com/FlagOpen/FlagEmbedding,12459,2026-10-27,v1.4.2,2026-08-24,MIT,false
+models,Qwen3-Embedding,QwenLM/Qwen3-Embedding,https://github.com/QwenLM/Qwen3-Embedding,2103,2025-09-30,,,,false
+new-2026,Graphify,Graphify-Labs/graphify,https://github.com/Graphify-Labs/graphify,166751,2026-12-29,v0.9.138,2026-12-29,Apache-2.0,false
+new-2026,Serviette,pathwaycom/serviette,https://github.com/pathwaycom/serviette,58530,2026-11-10,v0.1.8,2026-11-02,MIT,false
+new-2026,PageIndex,VectifyAI/PageIndex,https://github.com/VectifyAI/PageIndex,41446,2026-12-30,v0.8.13,2026-12-15,MIT,false
+new-2026,RAG-Anything,HKUDS/RAG-Anything,https://github.com/HKUDS/RAG-Anything,25894,2026-12-30,v1.4.5,2026-12-29,MIT,false
+new-2026,llmware,llmware-ai/llmware,https://github.com/llmware-ai/llmware,14825,2026-12-27,v0.4.7,2026-10-01,Apache-2.0,false
+new-2026,LEANN,StarTrail-org/LEANN,https://github.com/StarTrail-org/LEANN,13881,2026-12-27,v0.3.9,2026-11-02,MIT,false
+new-2026,HippoRAG,OSU-NLP-Group/HippoRAG,https://github.com/OSU-NLP-Group/HippoRAG,4212,2026-10-06,v1.0.0,2025-02-27,MIT,false
+parsing,markitdown,microsoft/markitdown,https://github.com/microsoft/markitdown,205465,2026-12-14,v0.1.10,2026-12-03,MIT,false
+parsing,PaddleOCR,PaddlePaddle/PaddleOCR,https://github.com/PaddlePaddle/PaddleOCR,95182,2026-12-03,v3.8.0,2026-12-03,Apache-2.0,false
+parsing,MinerU,opendatalab/MinerU,https://github.com/opendatalab/MinerU,89196,2026-12-30,mineru-4.5.7-released,2026-12-29,AGPL-3.0,false
+parsing,docling,docling-project/docling,https://github.com/docling-project/docling,72593,2026-12-30,v2.159.2,2026-12-23,MIT,false
+parsing,marker,datalab-to/marker,https://github.com/datalab-to/marker,41376,2026-12-28,v2.2.1,2026-12-07,Apache-2.0,false
+parsing,unstructured,Unstructured-IO/unstructured,https://github.com/Unstructured-IO/unstructured,16054,2026-12-30,0.27.40,2026-12-20,Apache-2.0,false
+persian,persian-rag,sadrmanesh/persian-rag,https://github.com/sadrmanesh/persian-rag,2,2026-11-23,v0.5.0,2026-11-04,MIT,false
+platform,dify,langgenius/dify,https://github.com/langgenius/dify,163970,2026-12-30,1.21.1,2026-12-25,Apache-2.0,false
+platform,open-webui,open-webui/open-webui,https://github.com/open-webui/open-webui,162499,2026-12-30,v0.14.3,2026-12-18,Custom (BSD + branding),false
+platform,ragflow,infiniflow/ragflow,https://github.com/infiniflow/ragflow,96895,2026-12-30,v1.1.0,2026-12-07,Apache-2.0,false
+platform,mem0,mem0ai/mem0,https://github.com/mem0ai/mem0,71158,2026-12-16,ts-v3.3.1,2026-09-25,Apache-2.0,false
+platform,anything-llm,Mintplex-Labs/anything-llm,https://github.com/Mintplex-Labs/anything-llm,69789,2026-12-24,v1.21.0,2026-12-11,MIT,false
+platform,private-gpt,zylon-ai/private-gpt,https://github.com/zylon-ai/private-gpt,57704,2026-12-29,v1.0.1,2026-06-18,Apache-2.0,false
+platform,LightRAG,HKUDS/LightRAG,https://github.com/HKUDS/LightRAG,41376,2026-12-29,v1.5.9rc2,2026-12-09,MIT,false
+platform,quivr,The-Vibe-Company/quivr,https://github.com/The-Vibe-Company/quivr,39734,2026-12-28,v2.29.1,2026-12-10,MIT,false
+platform,khoj,khoj-ai/khoj,https://github.com/khoj-ai/khoj,38570,2026-12-20,2.0.0,2026-12-20,AGPL-3.0,false
+platform,graphrag,microsoft/graphrag,https://github.com/microsoft/graphrag,37579,2026-12-28,v3.3.0,2026-10-08,MIT,false
+platform,cognee,topoteretes/cognee,https://github.com/topoteretes/cognee,34305,2026-12-30,v1.6.21,2026-12-28,Apache-2.0,false
+platform,graphiti,getzep/graphiti,https://github.com/getzep/graphiti,34048,2026-12-30,mcp-v2.0.0,2026-12-27,Apache-2.0,false
+platform,onyx,onyx-dot-app/onyx,https://github.com/onyx-dot-app/onyx,33968,2026-12-30,v6.0.4,2026-12-29,MIT core + enterprise (ee),false
+platform,FastGPT,labring/FastGPT,https://github.com/labring/FastGPT,30258,2026-12-30,v4.18.4,2026-12-23,Apache-2.0 + conditions,false
+platform,kotaemon,Cinnamon/kotaemon,https://github.com/Cinnamon/kotaemon,25979,2026-07-14,v0.12.0,2026-05-31,Apache-2.0,false
+platform,MaxKB,1Panel-dev/MaxKB,https://github.com/1Panel-dev/MaxKB,23789,2026-12-30,v3.0.0,2026-12-11,GPL-3.0,false
+platform,QAnything,netease-youdao/QAnything,https://github.com/netease-youdao/QAnything,14230,2026-09-23,v2.0.0,2024-08-30,AGPL-3.0,false
+platform,R2R,ehl-markets/R2R,https://github.com/ehl-markets/R2R,8158,2025-11-07,v3.6.5,2025-06-06,MIT,false
+platform,Verba,weaviate/Verba,https://github.com/weaviate/Verba,7675,2026-06-08,v2.1.3,2025-07-14,BSD-3-Clause,true
+platform,Pipeshub,pipeshub-ai/pipeshub-ai,https://github.com/pipeshub-ai/pipeshub-ai,4234,2026-12-30,v2.0.0,2026-12-29,Apache-2.0 + ee,false
+platform-archived,airweave,airweave-ai/airweave,https://github.com/airweave-ai/airweave,6540,2026-06-05,v0.9.73,2026-06-05,MIT,true
+platform-archived,Cognita,truefoundry/cognita,https://github.com/truefoundry/cognita,4415,2026-11-17,,,Apache-2.0,true
+vector-db,milvus,milvus-io/milvus,https://github.com/milvus-io/milvus,46971,2026-12-30,v3.0.8,2026-12-16,Apache-2.0,false
+vector-db,qdrant,qdrant/qdrant,https://github.com/qdrant/qdrant,36235,2026-12-29,v1.21.0,2026-12-21,Apache-2.0,false
+vector-db,chroma,chroma-core/chroma,https://github.com/chroma-core/chroma,29978,2026-12-25,1.5.9,2026-05-05,Apache-2.0,false
+vector-db,pgvector,pgvector/pgvector,https://github.com/pgvector/pgvector,24153,2026-12-26,,,NOASSERTION,false
+vector-db,weaviate,weaviate/weaviate,https://github.com/weaviate/weaviate,17023,2026-12-30,v1.41.3,2026-12-10,NOASSERTION,false
+vector-db,lancedb,lancedb/lancedb,https://github.com/lancedb/lancedb,12171,2026-12-30,v0.42.1,2026-11-30,Apache-2.0,false
+vector-db,vespa,vespa-engine/vespa,https://github.com/vespa-engine/vespa,7236,2026-12-30,v8.804.15,2026-12-09,Apache-2.0,false
+workflow,n8n,n8n-io/n8n,https://github.com/n8n-io/n8n,216012,2026-12-30,n8n@3.7.6,2026-12-24,Sustainable Use (fair-code),false
+workflow,langflow,langflow-ai/langflow,https://github.com/langflow-ai/langflow,157591,2026-12-30,v1.14.1,2026-12-15,MIT,false
+workflow,Flowise,FlowiseAI/Flowise,https://github.com/FlowiseAI/Flowise,55633,2026-08-13,flowise@3.1.4,2026-07-29,see repo (archived),true

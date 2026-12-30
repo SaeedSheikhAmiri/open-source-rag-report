@@ -1,0 +1,117 @@
+# Open-weight models for RAG — free / open-source
+# Data checked on Hugging Face: 2026-12-30
+# Format: name | params | license | link
+
+# ================= EMBEDDING (text) =================
+Qwen3-Embedding-0.6B | 0.6B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-Embedding-0.6B
+Qwen3-Embedding-4B | 4B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-Embedding-4B
+Qwen3-Embedding-8B | 8B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-Embedding-8B
+BGE-M3 | 568M | MIT | https://huggingface.co/BAAI/bge-m3
+multilingual-e5-small | 118M | MIT | https://huggingface.co/intfloat/multilingual-e5-small
+multilingual-e5-base | 278M | MIT | https://huggingface.co/intfloat/multilingual-e5-base
+multilingual-e5-large-instruct | 560M | MIT | https://huggingface.co/intfloat/multilingual-e5-large-instruct
+gte-multilingual-base | 305M | Apache-2.0 | https://huggingface.co/Alibaba-NLP/gte-multilingual-base
+harrier-oss-v1-0.6b | 0.6B | MIT | https://huggingface.co/microsoft/harrier-oss-v1-0.6b
+harrier-oss-v1-27b | 27B | MIT | https://huggingface.co/microsoft/harrier-oss-v1-27b
+granite-embedding-97m-multilingual-r2 | 97M | Apache-2.0 | https://huggingface.co/ibm-granite/granite-embedding-97m-multilingual-r2
+granite-embedding-311m-multilingual-r2 | 311M | Apache-2.0 | https://huggingface.co/ibm-granite/granite-embedding-311m-multilingual-r2
+nomic-embed-text-v1.5 | 137M | Apache-2.0 | https://huggingface.co/nomic-ai/nomic-embed-text-v1.5
+snowflake-arctic-embed-l-v2.0 | 568M | Apache-2.0 | https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0
+bge-large-en-v1.5 | 335M | MIT | https://huggingface.co/BAAI/bge-large-en-v1.5
+
+# ================= EMBEDDING (multimodal / page) =================
+Qwen3-VL-Embedding-2B | 2B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-VL-Embedding-2B
+Qwen3-VL-Embedding-8B | 8B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-VL-Embedding-8B
+ColPali v1.3 | ~3B | MIT | https://huggingface.co/vidore/colpali-v1.3
+ColQwen2.5 v0.2 | 3B | MIT | https://huggingface.co/vidore/colqwen2.5-v0.2
+
+# ================= RERANKER =================
+Qwen3-Reranker-0.6B | 0.6B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-Reranker-0.6B
+Qwen3-Reranker-4B | 4B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-Reranker-4B
+Qwen3-Reranker-8B | 8B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-Reranker-8B
+Qwen3-VL-Reranker-2B | 2B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-VL-Reranker-2B
+bge-reranker-v2-m3 | 568M | Apache-2.0 | https://huggingface.co/BAAI/bge-reranker-v2-m3
+bge-reranker-base | 278M | MIT | https://huggingface.co/BAAI/bge-reranker-base
+gte-multilingual-reranker-base | 306M | Apache-2.0 | https://huggingface.co/Alibaba-NLP/gte-multilingual-reranker-base
+mxbai-rerank-large-v2 | 1.5B | Apache-2.0 | https://huggingface.co/mixedbread-ai/mxbai-rerank-large-v2
+zerank-2-reranker | - | Apache-2.0 | https://huggingface.co/zeroentropy/zerank-2-reranker
+ms-marco-MiniLM-L6-v2 | 22M | Apache-2.0 | https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2
+
+# ================= LLM (text / multimodal) =================
+Qwen4-35B-A3B | 35B-A3B | Apache-2.0 | https://huggingface.co/Qwen/Qwen4-35B-A3B
+Qwen3.8-27B | 27B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3.8-27B
+Qwen3.6-35B-A3B | 35B-A3B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3.6-35B-A3B
+Qwen3.5-9B | 9B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3.5-9B
+Qwen3.5-4B | 4B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3.5-4B
+Qwen3-4B-Instruct-2507 | 4B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
+Qwen3-32B | 32B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-32B
+Qwen3-VL-8B-Instruct | 8B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct
+DeepSeek-V4.1-Flash | - | MIT | https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash
+DeepSeek-V4-Pro | - | MIT | https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro
+DeepSeek-V3.2 | ~685B | MIT | https://huggingface.co/deepseek-ai/DeepSeek-V3.2
+DeepSeek-R1 | ~671B | MIT | https://huggingface.co/deepseek-ai/DeepSeek-R1
+GLM-5.3-Flash | - | MIT | https://huggingface.co/zai-org/GLM-5.3-Flash
+GLM-4.7-Flash | - | MIT | https://huggingface.co/zai-org/GLM-4.7-Flash
+GLM-4.7 | - | MIT | https://huggingface.co/zai-org/GLM-4.7
+gpt-oss-120b | 120B | Apache-2.0 | https://huggingface.co/openai/gpt-oss-120b
+gpt-oss-20b | 20B | Apache-2.0 | https://huggingface.co/openai/gpt-oss-20b
+gemma-4-31B-it | 31B | Apache-2.0 | https://huggingface.co/google/gemma-4-31B-it
+gemma-4-26B-A4B-it | 26B-A4B | Apache-2.0 | https://huggingface.co/google/gemma-4-26B-A4B-it
+gemma-4-12B-it | 12B | Apache-2.0 | https://huggingface.co/google/gemma-4-12B-it
+gemma-4-E4B-it | 4B | Apache-2.0 | https://huggingface.co/google/gemma-4-E4B-it
+Ministral-3-14B-Instruct-2512 | 14B | Apache-2.0 | https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512
+Mistral-Small-3.1-24B-Instruct-2503 | 24B | Apache-2.0 | https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503
+Devstral-Small-2-24B-Instruct-2512 | 24B | Apache-2.0 | https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512
+granite-4.2-3b | 3B | Apache-2.0 | https://huggingface.co/ibm-granite/granite-4.2-3b
+granite-4.2-8b | 8B | Apache-2.0 | https://huggingface.co/ibm-granite/granite-4.2-8b
+granite-4.2-30b | 30B | Apache-2.0 | https://huggingface.co/ibm-granite/granite-4.2-30b
+Olmo-3-7B-Instruct | 7B | Apache-2.0 | https://huggingface.co/allenai/Olmo-3-7B-Instruct
+Olmo-3-7B-Think | 7B | Apache-2.0 | https://huggingface.co/allenai/Olmo-3-7B-Think
+MiniCPM5-2B | 2B | Apache-2.0 | https://huggingface.co/openbmb/MiniCPM5-2B
+MiniCPM5-15B-A2.5B | 15B-A2.5B | Apache-2.0 | https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+MiniCPM-V-4.7-35B-A3B | 35B-A3B | Apache-2.0 | https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B
+ERNIE-4.5-21B-A3B-Thinking | 21B-A3B | Apache-2.0 | https://huggingface.co/baidu/ERNIE-4.5-21B-A3B-Thinking
+MiMo-V2.6-Flash-RL | - | MIT | https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL
+MiMo-V2.5-Pro | - | MIT | https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro
+Step-3.7-Flash | - | Apache-2.0 | https://huggingface.co/stepfun-ai/Step-3.7-Flash
+Kimi-Linear-48B-A3B-Instruct | 48B-A3B | MIT | https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct
+
+# ================= OCR / DOCUMENT PARSING =================
+granite-docling-258M | 258M | Apache-2.0 | https://huggingface.co/ibm-granite/granite-docling-258M
+granite-docling-v2-2b | 2B | Apache-2.0 | https://huggingface.co/ibm-granite/granite-docling-v2-2b
+olmOCR-2-7B-1025 | 7B | Apache-2.0 | https://huggingface.co/allenai/olmOCR-2-7B-1025
+PaddleOCR-VL-1.8 | - | Apache-2.0 | https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8
+PaddleOCR-VL-1.6 | - | Apache-2.0 | https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6
+DeepSeek-OCR | ~3B | MIT | https://huggingface.co/deepseek-ai/DeepSeek-OCR
+GLM-OCR | - | MIT | https://huggingface.co/zai-org/GLM-OCR
+MiniCPM-OCR-1.0 | - | Apache-2.0 | https://huggingface.co/openbmb/MiniCPM-OCR-1.0
+Unlimited-OCR | - | MIT | https://huggingface.co/baidu/Unlimited-OCR
+GOT-OCR-2.0-hf | 580M | Apache-2.0 | https://huggingface.co/stepfun-ai/GOT-OCR-2.0-hf
+docling-layout-heron | - | Apache-2.0 | https://huggingface.co/docling-project/docling-layout-heron
+docling-models | - | Apache-2.0 / CDLA-Permissive-2.0 | https://huggingface.co/docling-project/docling-models
+
+# ================= ASR (speech to text) =================
+whisper-large-v3 | 1.55B | Apache-2.0 | https://huggingface.co/openai/whisper-large-v3
+whisper-large-v3-turbo | 809M | MIT | https://huggingface.co/openai/whisper-large-v3-turbo
+Qwen3-ASR-1.7B | 1.7B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-ASR-1.7B
+Qwen3-ASR-0.6B | 0.6B | Apache-2.0 | https://huggingface.co/Qwen/Qwen3-ASR-0.6B
+parakeet-tdt-0.6b-v3 | 0.6B | CC-BY-4.0 | https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+VibeVoice-ASR | - | MIT | https://huggingface.co/microsoft/VibeVoice-ASR
+Voxtral-Mini-3B-2507 | 3B | Apache-2.0 | https://huggingface.co/mistralai/Voxtral-Mini-3B-2507
+
+# ====== FREE OPEN WEIGHTS WITH CUSTOM LICENSES (not OSI; check before SaaS) ======
+Kimi-K3 | - | Kimi K3 License | https://huggingface.co/moonshotai/Kimi-K3
+MiniMax-M3 | - | MiniMax Community License | https://huggingface.co/MiniMaxAI/MiniMax-M3
+GLM-5.4 | - | GLM Custom License | https://huggingface.co/zai-org/GLM-5.4
+GLM-5.3 | - | GLM Custom License | https://huggingface.co/zai-org/GLM-5.3
+NVIDIA-Nemotron-3-Super-120B-A12B | 120B-A12B | NVIDIA Open Model License | https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16
+Mistral-Large-4-1T-A52B | 1T-A52B | Mistral Custom License | https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B
+Hy4-flash | - | Tencent Hy License | https://huggingface.co/tencent/Hy4-flash
+Llama-3.3-70B-Instruct | 70B | Llama 3.3 Community License | https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct
+Llama-3.1-8B-Instruct | 8B | Llama 3.1 Community License | https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
+Llama-4-Scout-17B-16E-Instruct | 109B-A17B | Llama 4 Community License | https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct
+EmbeddingGemma-300m | 300M | Gemma Terms | https://huggingface.co/google/embeddinggemma-300m
+chandra-ocr-2 | - | OpenRAIL | https://huggingface.co/datalab-to/chandra-ocr-2
+surya-ocr-2.5 | - | OpenRAIL | https://huggingface.co/datalab-to/surya-ocr-2.5
+NVIDIA-Nemotron-Parse-2.0 | - | OpenMDW-1.1 | https://huggingface.co/nvidia/NVIDIA-Nemotron-Parse-2.0
+nvidia-nemotron-3.5-asr-streaming-0.6b | 0.6B | OpenMDW-1.1 | https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b
